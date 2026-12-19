@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Hireway: a job platform
 
 Job seekers find and apply for jobs. Employers post jobs and manage applicants. An admin reviews every job,
@@ -88,3 +89,7 @@ cd frontend && npm run e2e    # Cypress (downloads Cypress on first run; start A
 - **API on Render:** push to GitHub, create a Blueprint from `render.yaml`, then set `CLIENT_ORIGIN`, `ADMIN_EMAIL` and `ADMIN_PASSWORD`.
   Production does not seed demo users or sample jobs. Register an employer, post a job and approve it from the admin account.
 - **Frontend on Vercel:** root directory `frontend`, environment variable `VITE_API_URL` = your Render URL. `vercel.json` handles SPA routing.
+=======
+# CS5-web-project-2026-
+by dawer  
+>>>>>>> 25bcd97d2c54d409e872df2921ccdcb13382740a
